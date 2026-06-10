@@ -1,0 +1,16 @@
+pairwise-evaluation-framework/
+├── README.md
+├── rubrics/
+│   ├── fluency_rubric.csv
+│   ├── factual_accuracy_rubric.csv
+│   ├── safety_scorecard.md
+│   └── cultural_relevance_oromo.csv
+├── templates/
+│   ├── evaluation_form.xlsx
+│   └── pairwise_template.json
+├── sample_data/
+│   ├── response_A.txt
+│   ├── response_B.txt
+│   └── human_judgment_notes.md
+└── scripts/
+    └── calculate_agreement.py (optional simple Python script)
